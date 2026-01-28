@@ -1,0 +1,27 @@
+{
+  "agent_name": "Email Sender Agent",
+  "agent_id": "6979a292a5d355f8aa4891d3",
+  "test_message": "Send email to sarah.johnson@techcorp.com with subject 'Loved your reaction to my AI automation post' and body 'Hi Sarah, I noticed you engaged with my post about AI in sales...'",
+  "expected_purpose": "custom",
+  "timestamp": "2026-01-28T05:47:55.627707",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "error",
+    "result": {
+      "email_sent": false,
+      "recipient": "sarah.johnson@techcorp.com",
+      "subject": "Loved your reaction to my AI automation post",
+      "sent_at": "2023-11-29T00:00:00Z",
+      "message_id": "",
+      "delivery_status": "failed",
+      "error_message": "Failed to get sender information: Failed to fetch user profile: 403",
+      "contact_record_updated": false
+    },
+    "metadata": {
+      "agent_name": "Email Sender Agent",
+      "timestamp": "2023-11-29T00:00:00Z"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"error\",\n  \"result\": {\n    \"email_sent\": false,\n    \"recipient\": \"sarah.johnson@techcorp.com\",\n    \"subject\": \"Loved your reaction to my AI automation post\",\n    \"sent_at\": \"2023-11-29T00:00:00Z\",\n    \"message_id\": \"\",\n    \"delivery_status\": \"failed\",\n    \"error_message\": \"Failed to get sender information: Failed to fetch user profile: 403\",\n    \"contact_record_updated\": false\n  },\n  \"metadata\": {\n    \"agent_name\": \"Email Sender Agent\",\n    \"timestamp\": \"2023-11-29T00:00:00Z\"\n  }\n}"
+}

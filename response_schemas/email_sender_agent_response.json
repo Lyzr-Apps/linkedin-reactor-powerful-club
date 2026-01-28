@@ -1,0 +1,61 @@
+{
+  "agent_name": "Email Sender Agent",
+  "agent_id": "6979a292a5d355f8aa4891d3",
+  "agent_purpose": "custom",
+  "description": "Sends emails via Gmail and returns delivery status with message ID and contact update confirmation",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "email_sent": "boolean",
+      "recipient": "string",
+      "subject": "string",
+      "sent_at": "string",
+      "message_id": "string",
+      "delivery_status": "string",
+      "error_message": "string",
+      "contact_record_updated": "boolean"
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "error",
+    "result": {
+      "email_sent": false,
+      "recipient": "sarah.johnson@techcorp.com",
+      "subject": "Loved your reaction to my AI automation post",
+      "sent_at": "2023-11-29T00:00:00Z",
+      "message_id": "",
+      "delivery_status": "failed",
+      "error_message": "Failed to get sender information: Failed to fetch user profile: 403",
+      "contact_record_updated": false
+    },
+    "metadata": {
+      "agent_name": "Email Sender Agent",
+      "timestamp": "2023-11-29T00:00:00Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-01-28T05:47:55.628642",
+  "test_message_used": "Provide a sample response",
+  "actual_test_response": {
+    "status": "error",
+    "result": {
+      "email_sent": false,
+      "recipient": "sarah.johnson@techcorp.com",
+      "subject": "Loved your reaction to my AI automation post",
+      "sent_at": "2023-11-29T00:00:00Z",
+      "message_id": "",
+      "delivery_status": "failed",
+      "error_message": "Failed to get sender information: Failed to fetch user profile: 403",
+      "contact_record_updated": false
+    },
+    "metadata": {
+      "agent_name": "Email Sender Agent",
+      "timestamp": "2023-11-29T00:00:00Z"
+    }
+  },
+  "test_passed": true
+}

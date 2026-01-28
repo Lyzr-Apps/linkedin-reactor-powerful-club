@@ -1,0 +1,80 @@
+{
+  "agent_name": "Profile Enrichment Agent",
+  "agent_id": "6979a24588953e3309db0dd1",
+  "agent_purpose": "parser",
+  "description": "Extracts and structures LinkedIn profile data including name, role, company, headline, and recent activity",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "profile_data": {
+        "full_name": "string",
+        "current_role": "string",
+        "company": "string",
+        "headline": "string",
+        "recent_activity": [
+          "string"
+        ],
+        "engagement_type": "string",
+        "profile_url": "string"
+      },
+      "enrichment_confidence": "number",
+      "data_completeness": "string"
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "profile_data": {
+        "full_name": "Sarah Johnson",
+        "current_role": "VP of Sales",
+        "company": "TechCorp",
+        "headline": "VP of Sales at TechCorp | Driving Revenue Growth with AI Automation",
+        "recent_activity": [
+          "Reacted to a post about AI automation",
+          "Shared an article on sales strategy in technology industries",
+          "Commented on a discussion about scaling sales teams with AI tools"
+        ],
+        "engagement_type": "reaction",
+        "profile_url": "https://www.linkedin.com/in/sarah-johnson-techcorp"
+      },
+      "enrichment_confidence": 0.95,
+      "data_completeness": "complete"
+    },
+    "metadata": {
+      "agent_name": "Profile Enrichment Agent",
+      "timestamp": "2024-06-12T14:32:17Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-01-28T05:47:21.340483",
+  "test_message_used": "Parse this sample text for testing",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "profile_data": {
+        "full_name": "Sarah Johnson",
+        "current_role": "VP of Sales",
+        "company": "TechCorp",
+        "headline": "VP of Sales at TechCorp | Driving Revenue Growth with AI Automation",
+        "recent_activity": [
+          "Reacted to a post about AI automation",
+          "Shared an article on sales strategy in technology industries",
+          "Commented on a discussion about scaling sales teams with AI tools"
+        ],
+        "engagement_type": "reaction",
+        "profile_url": "https://www.linkedin.com/in/sarah-johnson-techcorp"
+      },
+      "enrichment_confidence": 0.95,
+      "data_completeness": "complete"
+    },
+    "metadata": {
+      "agent_name": "Profile Enrichment Agent",
+      "timestamp": "2024-06-12T14:32:17Z"
+    }
+  },
+  "test_passed": true
+}

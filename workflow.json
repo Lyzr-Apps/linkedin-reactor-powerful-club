@@ -1,0 +1,165 @@
+{
+  "workflow_name": "Lead Processing Workflow",
+  "description": "Automated LinkedIn reactor lead processing with profile enrichment, email personalization, and delivery tracking",
+  "trigger": "New reaction detected (webhook/scheduled poll)",
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "New LinkedIn Reaction",
+      "nodeCategory": "input",
+      "position": {
+        "x": 100,
+        "y": 200
+      }
+    },
+    {
+      "id": "lead_manager",
+      "type": "Agent",
+      "label": "Lead Processing Manager",
+      "nodeCategory": "agent",
+      "agent_id": "6979a272a5d355f8aa4891b1",
+      "agent_type": "manager",
+      "position": {
+        "x": 350,
+        "y": 200
+      }
+    },
+    {
+      "id": "profile_enrichment",
+      "type": "Agent",
+      "label": "Profile Enrichment Agent",
+      "nodeCategory": "agent",
+      "agent_id": "6979a24588953e3309db0dd1",
+      "agent_type": "sub-agent",
+      "position": {
+        "x": 350,
+        "y": 350
+      }
+    },
+    {
+      "id": "email_personalization",
+      "type": "Agent",
+      "label": "Email Personalization Agent",
+      "nodeCategory": "agent",
+      "agent_id": "6979a25788953e3309db0de6",
+      "agent_type": "sub-agent",
+      "position": {
+        "x": 550,
+        "y": 350
+      }
+    },
+    {
+      "id": "email_sender",
+      "type": "Agent",
+      "label": "Email Sender Agent",
+      "nodeCategory": "agent",
+      "agent_id": "6979a292a5d355f8aa4891d3",
+      "agent_type": "independent",
+      "position": {
+        "x": 650,
+        "y": 200
+      }
+    },
+    {
+      "id": "output_node",
+      "type": "Output",
+      "label": "Review Queue",
+      "nodeCategory": "end",
+      "position": {
+        "x": 900,
+        "y": 200
+      }
+    }
+  ],
+  "edges": [
+    {
+      "source": "input_node",
+      "target": "lead_manager",
+      "label": "Reaction Event"
+    },
+    {
+      "source": "lead_manager",
+      "target": "profile_enrichment",
+      "label": "Enrich Profile"
+    },
+    {
+      "source": "lead_manager",
+      "target": "email_personalization",
+      "label": "Generate Email"
+    },
+    {
+      "source": "lead_manager",
+      "target": "email_sender",
+      "label": "Approved Email"
+    },
+    {
+      "source": "profile_enrichment",
+      "target": "output_node",
+      "label": "Profile Data"
+    },
+    {
+      "source": "email_personalization",
+      "target": "output_node",
+      "label": "Email Content"
+    },
+    {
+      "source": "email_sender",
+      "target": "output_node",
+      "label": "Delivery Status"
+    }
+  ],
+  "agents": [
+    {
+      "name": "Profile Enrichment Agent",
+      "agent_id": "6979a24588953e3309db0dd1",
+      "type": "sub-agent",
+      "description": "Extracts reactor's LinkedIn profile data including name, role, company, headline, and recent activity for personalization",
+      "model": "gpt-4.1",
+      "provider": "OpenAI",
+      "temperature": 0.2,
+      "top_p": 1
+    },
+    {
+      "name": "Email Personalization Agent",
+      "agent_id": "6979a25788953e3309db0de6",
+      "type": "sub-agent",
+      "description": "Generates personalized cold email content based on enriched profile data, tailoring message to reactor's role and company",
+      "model": "gpt-4.1",
+      "provider": "OpenAI",
+      "temperature": 0.7,
+      "top_p": 0.95
+    },
+    {
+      "name": "Lead Processing Manager",
+      "agent_id": "6979a272a5d355f8aa4891b1",
+      "type": "manager",
+      "description": "Coordinates profile enrichment and email generation for new LinkedIn reactors, aggregates data for review queue",
+      "model": "gpt-4.1",
+      "provider": "OpenAI",
+      "temperature": 0.3,
+      "top_p": 1,
+      "managed_agents": [
+        {
+          "id": "6979a24588953e3309db0dd1",
+          "name": "Profile Enrichment Agent"
+        },
+        {
+          "id": "6979a25788953e3309db0de6",
+          "name": "Email Personalization Agent"
+        }
+      ]
+    },
+    {
+      "name": "Email Sender Agent",
+      "agent_id": "6979a292a5d355f8aa4891d3",
+      "type": "independent",
+      "description": "Sends approved personalized emails via Gmail, logs delivery status, and updates contact records",
+      "model": "gpt-4.1",
+      "provider": "OpenAI",
+      "temperature": 0.2,
+      "top_p": 1,
+      "tools": ["gmail"]
+    }
+  ]
+}

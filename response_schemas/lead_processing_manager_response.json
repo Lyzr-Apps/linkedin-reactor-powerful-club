@@ -1,0 +1,137 @@
+{
+  "agent_name": "Lead Processing Manager",
+  "agent_id": "6979a272a5d355f8aa4891b1",
+  "agent_purpose": "manager",
+  "description": "Orchestrates lead processing workflow by coordinating profile enrichment and email generation, aggregating results for review",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "lead_id": "string",
+      "reactor_summary": {
+        "name": "string",
+        "role": "string",
+        "company": "string"
+      },
+      "profile_enrichment_status": "string",
+      "email_generation_status": "string",
+      "aggregated_data": {
+        "profile_data": {
+          "full_name": "string",
+          "current_role": "string",
+          "company": "string",
+          "headline": "string",
+          "recent_activity": [
+            "string"
+          ],
+          "engagement_type": "string",
+          "profile_url": "string"
+        },
+        "email_content": {
+          "subject_line": "string",
+          "greeting": "string",
+          "opening_paragraph": "string",
+          "value_proposition": "string",
+          "call_to_action": "string",
+          "signature": "string",
+          "full_email_body": "string"
+        }
+      },
+      "ready_for_review": "boolean",
+      "next_action": "string"
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "lead_id": "lead_mchen_20240613",
+      "reactor_summary": {
+        "name": "Michael Chen",
+        "role": "CTO",
+        "company": "DataFlow Inc"
+      },
+      "profile_enrichment_status": "completed",
+      "email_generation_status": "completed",
+      "aggregated_data": {
+        "profile_data": {
+          "full_name": "Michael Chen",
+          "current_role": "CTO",
+          "company": "DataFlow Inc",
+          "headline": "CTO at DataFlow Inc | Driving Innovation in SaaS and Cloud Infrastructure",
+          "recent_activity": [
+            "Reacted to a post about scaling SaaS platforms",
+            "Shared an article on cloud-native application design",
+            "Commented on a discussion about AI in enterprise SaaS"
+          ],
+          "engagement_type": "reacted",
+          "profile_url": "https://www.linkedin.com/in/michaelchen-dataflow"
+        },
+        "email_content": {
+          "subject_line": "Scaling SaaS with Cloud-Native Innovation",
+          "greeting": "Hi Michael,",
+          "opening_paragraph": "I noticed your recent engagement around scaling SaaS platforms and your insightful share on cloud-native application design. As CTO at DataFlow Inc, your dedication to driving innovation in SaaS and cloud infrastructure truly stands out.",
+          "value_proposition": "We help tech leaders like you accelerate SaaS growth by optimizing cloud-native architectures\u2014reducing complexity and enabling seamless scalability. Our solutions empower enterprise teams to embed AI and automation, delivering both performance gains and operational flexibility.",
+          "call_to_action": "Are you open to a brief chat next week to explore how we can support DataFlow Inc\u2019s journey in scaling SaaS platforms more efficiently?",
+          "signature": "Best regards,\nAlex Morgan\nSolutions Consultant\nInnovateX Technologies",
+          "full_email_body": "Hi Michael,\n\nI noticed your recent engagement around scaling SaaS platforms and your insightful share on cloud-native application design. As CTO at DataFlow Inc, your dedication to driving innovation in SaaS and cloud infrastructure truly stands out.\n\nWe help tech leaders like you accelerate SaaS growth by optimizing cloud-native architectures\u2014reducing complexity and enabling seamless scalability. Our solutions empower enterprise teams to embed AI and automation, delivering both performance gains and operational flexibility.\n\nAre you open to a brief chat next week to explore how we can support DataFlow Inc\u2019s journey in scaling SaaS platforms more efficiently?\n\nBest regards,\nAlex Morgan\nSolutions Consultant\nInnovateX Technologies"
+        }
+      },
+      "ready_for_review": true,
+      "next_action": "Send to review queue for approval before outreach."
+    },
+    "metadata": {
+      "agent_name": "Lead Processing Manager",
+      "timestamp": "2024-06-13T17:23:15Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-01-28T05:47:49.928397",
+  "test_message_used": "Process this request and coordinate sub-agents",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "lead_id": "lead_mchen_20240613",
+      "reactor_summary": {
+        "name": "Michael Chen",
+        "role": "CTO",
+        "company": "DataFlow Inc"
+      },
+      "profile_enrichment_status": "completed",
+      "email_generation_status": "completed",
+      "aggregated_data": {
+        "profile_data": {
+          "full_name": "Michael Chen",
+          "current_role": "CTO",
+          "company": "DataFlow Inc",
+          "headline": "CTO at DataFlow Inc | Driving Innovation in SaaS and Cloud Infrastructure",
+          "recent_activity": [
+            "Reacted to a post about scaling SaaS platforms",
+            "Shared an article on cloud-native application design",
+            "Commented on a discussion about AI in enterprise SaaS"
+          ],
+          "engagement_type": "reacted",
+          "profile_url": "https://www.linkedin.com/in/michaelchen-dataflow"
+        },
+        "email_content": {
+          "subject_line": "Scaling SaaS with Cloud-Native Innovation",
+          "greeting": "Hi Michael,",
+          "opening_paragraph": "I noticed your recent engagement around scaling SaaS platforms and your insightful share on cloud-native application design. As CTO at DataFlow Inc, your dedication to driving innovation in SaaS and cloud infrastructure truly stands out.",
+          "value_proposition": "We help tech leaders like you accelerate SaaS growth by optimizing cloud-native architectures\u2014reducing complexity and enabling seamless scalability. Our solutions empower enterprise teams to embed AI and automation, delivering both performance gains and operational flexibility.",
+          "call_to_action": "Are you open to a brief chat next week to explore how we can support DataFlow Inc\u2019s journey in scaling SaaS platforms more efficiently?",
+          "signature": "Best regards,\nAlex Morgan\nSolutions Consultant\nInnovateX Technologies",
+          "full_email_body": "Hi Michael,\n\nI noticed your recent engagement around scaling SaaS platforms and your insightful share on cloud-native application design. As CTO at DataFlow Inc, your dedication to driving innovation in SaaS and cloud infrastructure truly stands out.\n\nWe help tech leaders like you accelerate SaaS growth by optimizing cloud-native architectures\u2014reducing complexity and enabling seamless scalability. Our solutions empower enterprise teams to embed AI and automation, delivering both performance gains and operational flexibility.\n\nAre you open to a brief chat next week to explore how we can support DataFlow Inc\u2019s journey in scaling SaaS platforms more efficiently?\n\nBest regards,\nAlex Morgan\nSolutions Consultant\nInnovateX Technologies"
+        }
+      },
+      "ready_for_review": true,
+      "next_action": "Send to review queue for approval before outreach."
+    },
+    "metadata": {
+      "agent_name": "Lead Processing Manager",
+      "timestamp": "2024-06-13T17:23:15Z"
+    }
+  },
+  "test_passed": true
+}

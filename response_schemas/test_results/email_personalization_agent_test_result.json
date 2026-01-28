@@ -1,0 +1,35 @@
+{
+  "agent_name": "Email Personalization Agent",
+  "agent_id": "6979a25788953e3309db0de6",
+  "test_message": "Create personalized email for: Name: Sarah Johnson, Role: VP of Sales, Company: TechCorp, Headline: Helping B2B companies scale revenue through strategic partnerships, Post reacted to: AI automation in sales",
+  "expected_purpose": "custom",
+  "timestamp": "2026-01-28T05:47:26.720843",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "success",
+    "result": {
+      "email_content": {
+        "subject_line": "Unlock New Revenue with AI-Powered Sales Automation",
+        "greeting": "Hi Sarah,",
+        "opening_paragraph": "I noticed your focus at TechCorp on scaling B2B revenue via strategic partnerships\u2014an approach I greatly admire. I also saw your recent engagement with content on AI automation in sales, which shows your commitment to innovative solutions.",
+        "value_proposition": "Given your passion for leveraging technology to drive growth, I wanted to share how our AI-driven sales automation platform can help your team identify high-value partnership opportunities faster, streamline outreach, and elevate your sales strategy\u2014leading directly to tangible revenue gains.",
+        "call_to_action": "If you have 15 minutes this week, I\u2019d love to show you a quick demo tailored to TechCorp\u2019s sales initiatives and discuss how we can drive measurable impact together.",
+        "signature": "Best regards,\nAlex Carter\nEnterprise Sales Solutions",
+        "full_email_body": "Hi Sarah,\n\nI noticed your focus at TechCorp on scaling B2B revenue via strategic partnerships\u2014an approach I greatly admire. I also saw your recent engagement with content on AI automation in sales, which shows your commitment to innovative solutions.\n\nGiven your passion for leveraging technology to drive growth, I wanted to share how our AI-driven sales automation platform can help your team identify high-value partnership opportunities faster, streamline outreach, and elevate your sales strategy\u2014leading directly to tangible revenue gains.\n\nIf you have 15 minutes this week, I\u2019d love to show you a quick demo tailored to TechCorp\u2019s sales initiatives and discuss how we can drive measurable impact together.\n\nBest regards,\nAlex Carter\nEnterprise Sales Solutions"
+      },
+      "personalization_elements": [
+        "Mention of Sarah's VP of Sales role at TechCorp",
+        "Reference to her focus on scaling B2B revenue through partnerships",
+        "Observation of her engagement with AI automation in sales content"
+      ],
+      "tone": "professional",
+      "estimated_engagement_score": "0.86"
+    },
+    "metadata": {
+      "agent_name": "Email Personalization Agent",
+      "timestamp": "2024-06-12T12:00:00Z"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"success\",\n  \"result\": {\n    \"email_content\": {\n      \"subject_line\": \"Unlock New Revenue with AI-Powered Sales Automation\",\n      \"greeting\": \"Hi Sarah,\",\n      \"opening_paragraph\": \"I noticed your focus at TechCorp on scaling B2B revenue via strategic partnerships\u2014an approach I greatly admire. I also saw your recent engagement with content on AI automation in sales, which shows your commitment to innovative solutions.\",\n      \"value_proposition\": \"Given your passion for leveraging technology to drive growth, I wanted to share how our AI-driven sales automation platform can help your team identify high-value partnership opportunities faster, streamline outreach, and elevate your sales strategy\u2014leading directly to tangible revenue gains.\",\n      \"call_to_action\": \"If you have 15 minutes this week, I\u2019d love to show you a quick demo tailored to TechCorp\u2019s sales initiatives and discuss how we can drive measurable impact together.\",\n      \"signature\": \"Best regards,\\nAlex Carter\\nEnterprise Sales Solutions\",\n      \"full_email_body\": \"Hi Sarah,\\n\\nI noticed your focus at TechCorp on scaling B2B revenue via strategic partnerships\u2014an approach I greatly admire. I also saw your recent engagement with content on AI automation in sales, which shows your commitment to innovative solutions.\\n\\nGiven your passion for leveraging technology to drive growth, I wanted to share how our AI-driven sales automation platform can help your team identify high-value partnership opportunities faster, streamline outreach, and elevate your sales strategy\u2014leading directly to tangible revenue gains.\\n\\nIf you have 15 minutes this week, I\u2019d love to show you a quick demo tailored to TechCorp\u2019s sales initiatives and discuss how we can drive measurable impact together.\\n\\nBest regards,\\nAlex Carter\\nEnterprise Sales Solutions\"\n    },\n    \"personalization_elements\": [\n      \"Mention of Sarah's VP of Sales role at TechCorp\",\n      \"Reference to her focus on scaling B2B revenue through partnerships\",\n      \"Observation of her engagement with AI automation in sales content\"\n    ],\n    \"tone\": \"professional\",\n    \"estimated_engagement_score\": \"0.86\"\n  },\n  \"metadata\": {\n    \"agent_name\": \"Email Personalization Agent\",\n    \"timestamp\": \"2024-06-12T12:00:00Z\"\n  }\n}"
+}

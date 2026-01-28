@@ -1,0 +1,34 @@
+{
+  "agent_name": "Profile Enrichment Agent",
+  "agent_id": "6979a24588953e3309db0dd1",
+  "test_message": "Extract profile data for Sarah Johnson who reacted to my post about AI automation. Her LinkedIn shows she's VP of Sales at TechCorp.",
+  "expected_purpose": "parser",
+  "timestamp": "2026-01-28T05:47:21.339777",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "success",
+    "result": {
+      "profile_data": {
+        "full_name": "Sarah Johnson",
+        "current_role": "VP of Sales",
+        "company": "TechCorp",
+        "headline": "VP of Sales at TechCorp | Driving Revenue Growth with AI Automation",
+        "recent_activity": [
+          "Reacted to a post about AI automation",
+          "Shared an article on sales strategy in technology industries",
+          "Commented on a discussion about scaling sales teams with AI tools"
+        ],
+        "engagement_type": "reaction",
+        "profile_url": "https://www.linkedin.com/in/sarah-johnson-techcorp"
+      },
+      "enrichment_confidence": 0.95,
+      "data_completeness": "complete"
+    },
+    "metadata": {
+      "agent_name": "Profile Enrichment Agent",
+      "timestamp": "2024-06-12T14:32:17Z"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"success\",\n  \"result\": {\n    \"profile_data\": {\n      \"full_name\": \"Sarah Johnson\",\n      \"current_role\": \"VP of Sales\",\n      \"company\": \"TechCorp\",\n      \"headline\": \"VP of Sales at TechCorp | Driving Revenue Growth with AI Automation\",\n      \"recent_activity\": [\n        \"Reacted to a post about AI automation\",\n        \"Shared an article on sales strategy in technology industries\",\n        \"Commented on a discussion about scaling sales teams with AI tools\"\n      ],\n      \"engagement_type\": \"reaction\",\n      \"profile_url\": \"https://www.linkedin.com/in/sarah-johnson-techcorp\"\n    },\n    \"enrichment_confidence\": 0.95,\n    \"data_completeness\": \"complete\"\n  },\n  \"metadata\": {\n    \"agent_name\": \"Profile Enrichment Agent\",\n    \"timestamp\": \"2024-06-12T14:32:17Z\"\n  }\n}"
+}

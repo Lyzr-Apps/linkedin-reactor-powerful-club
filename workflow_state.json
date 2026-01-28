@@ -1,0 +1,57 @@
+{
+  "workflow_created": true,
+  "agents": [
+    {
+      "name": "Profile Enrichment Agent",
+      "agent_id": "6979a24588953e3309db0dd1",
+      "type": "sub-agent",
+      "status": "created",
+      "model": "gpt-4.1",
+      "provider": "OpenAI",
+      "temperature": 0.2,
+      "top_p": 1,
+      "response_schema_saved": true
+    },
+    {
+      "name": "Email Personalization Agent",
+      "agent_id": "6979a25788953e3309db0de6",
+      "type": "sub-agent",
+      "status": "created",
+      "model": "gpt-4.1",
+      "provider": "OpenAI",
+      "temperature": 0.7,
+      "top_p": 0.95,
+      "response_schema_saved": true
+    },
+    {
+      "name": "Lead Processing Manager",
+      "agent_id": "6979a272a5d355f8aa4891b1",
+      "type": "manager",
+      "status": "created",
+      "model": "gpt-4.1",
+      "provider": "OpenAI",
+      "temperature": 0.3,
+      "top_p": 1,
+      "managed_agents": [
+        "6979a24588953e3309db0dd1",
+        "6979a25788953e3309db0de6"
+      ],
+      "response_schema_saved": true
+    },
+    {
+      "name": "Email Sender Agent",
+      "agent_id": "6979a292a5d355f8aa4891d3",
+      "type": "independent",
+      "status": "created",
+      "model": "gpt-4.1",
+      "provider": "OpenAI",
+      "temperature": 0.2,
+      "top_p": 1,
+      "tools": ["gmail"],
+      "response_schema_saved": true
+    }
+  ],
+  "total_agents": 4,
+  "created_at": "2026-01-28T00:00:00Z",
+  "last_updated": "2026-01-28T00:00:00Z"
+}
